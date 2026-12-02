@@ -3,134 +3,144 @@
     {
       "get_latest_game_rsp": {
         "action": 1,
-        "client_version": "2.7.91",
+        "client_version": "2.8.01",
         "launcher_action": 0,
+        "local_version_tip": 0,
+        "other_pkgs": [],
+        "package_splitting": -1,
         "patch": null,
         "pkg": {
           "file_id": "0",
-          "file_path": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/79.0/update/1/1/Windows/79.0.0_R4C8v7EmosKsRK1Q/files",
-          "game_files_md5": "eac1ac45b50ac95a740290c4daf4b93e",
+          "file_path": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/files",
+          "game_files_md5": "dfd0e83bf27c2431b2034ae51e9e897a",
           "md5": "",
+          "new_game_files_md5": "",
           "package_size": "0",
+          "package_type": "ALL_PACKAGE",
           "packs": [
             {
-              "md5": "5abdf2176cef00825ac4d92bbb9ea5e6",
+              "md5": "3c37edc8eca4f89865211679add7ca3e",
               "package_size": "1073741824",
-              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/79.0/update/1/1/Windows/79.0.0_R4C8v7EmosKsRK1Q/packs/production_079-79.0.0-f5c85b0da30-54-HG.zip.001"
+              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.001"
             },
             {
-              "md5": "c7f3373be272a2ea041b2d73f3b98381",
+              "md5": "40dc08222558466ee3a58154ba2f410c",
               "package_size": "1073741824",
-              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/79.0/update/1/1/Windows/79.0.0_R4C8v7EmosKsRK1Q/packs/production_079-79.0.0-f5c85b0da30-54-HG.zip.002"
+              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.002"
             },
             {
-              "md5": "f110c5f39ccf322819d39a569802de20",
+              "md5": "e4bfe1cd61f3a98be6789056f96815f9",
               "package_size": "1073741824",
-              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/79.0/update/1/1/Windows/79.0.0_R4C8v7EmosKsRK1Q/packs/production_079-79.0.0-f5c85b0da30-54-HG.zip.003"
+              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.003"
             },
             {
-              "md5": "7a73cbbcdb585e9ba572fdcb41a8bfa1",
+              "md5": "a53c0703399b6d3023c7ff6f9ec728f4",
               "package_size": "1073741824",
-              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/79.0/update/1/1/Windows/79.0.0_R4C8v7EmosKsRK1Q/packs/production_079-79.0.0-f5c85b0da30-54-HG.zip.004"
+              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.004"
             },
             {
-              "md5": "17c4e2833ac6aff8902887e7a0b7f2e3",
+              "md5": "56864988f5f3d563441ca43f6ec21583",
               "package_size": "1073741824",
-              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/79.0/update/1/1/Windows/79.0.0_R4C8v7EmosKsRK1Q/packs/production_079-79.0.0-f5c85b0da30-54-HG.zip.005"
+              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.005"
             },
             {
-              "md5": "ae26f544051b1641f48806daae05d4d8",
+              "md5": "01781b1639dbf7ea5f9b4f72e80d72c7",
               "package_size": "1073741824",
-              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/79.0/update/1/1/Windows/79.0.0_R4C8v7EmosKsRK1Q/packs/production_079-79.0.0-f5c85b0da30-54-HG.zip.006"
+              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.006"
             },
             {
-              "md5": "3f4f61b1a3fdcb5dffed76dd966232b8",
+              "md5": "be3c086654bde4ca4252d54559f17041",
               "package_size": "1073741824",
-              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/79.0/update/1/1/Windows/79.0.0_R4C8v7EmosKsRK1Q/packs/production_079-79.0.0-f5c85b0da30-54-HG.zip.007"
+              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.007"
             },
             {
-              "md5": "7a691980df9e0e829dacf7dec4d9e08d",
+              "md5": "b959aee5a574ec26c27a2821204ff52c",
               "package_size": "1073741824",
-              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/79.0/update/1/1/Windows/79.0.0_R4C8v7EmosKsRK1Q/packs/production_079-79.0.0-f5c85b0da30-54-HG.zip.008"
+              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.008"
             },
             {
-              "md5": "a74899945ad158b359050dc65aec17fa",
+              "md5": "33c673835a19871e29e4f88f4e343d25",
               "package_size": "1073741824",
-              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/79.0/update/1/1/Windows/79.0.0_R4C8v7EmosKsRK1Q/packs/production_079-79.0.0-f5c85b0da30-54-HG.zip.009"
+              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.009"
             },
             {
-              "md5": "7ffc924088f7461ec2c789eea2a264f8",
+              "md5": "bbda56de0ed64cf5622fc71fa315a71a",
               "package_size": "1073741824",
-              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/79.0/update/1/1/Windows/79.0.0_R4C8v7EmosKsRK1Q/packs/production_079-79.0.0-f5c85b0da30-54-HG.zip.010"
+              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.010"
             },
             {
-              "md5": "0e98d4781d28a41332e6e1c93b47902a",
+              "md5": "ff8cbeb94f28e4c98538ffcbd73b8558",
               "package_size": "1073741824",
-              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/79.0/update/1/1/Windows/79.0.0_R4C8v7EmosKsRK1Q/packs/production_079-79.0.0-f5c85b0da30-54-HG.zip.011"
+              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.011"
             },
             {
-              "md5": "0db762e6406a9469c90d28b2b08c9db8",
+              "md5": "df831656184faa635f51c6344f204401",
               "package_size": "1073741824",
-              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/79.0/update/1/1/Windows/79.0.0_R4C8v7EmosKsRK1Q/packs/production_079-79.0.0-f5c85b0da30-54-HG.zip.012"
+              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.012"
             },
             {
-              "md5": "ba68da2217ccdef9f229e6211a28ecc3",
+              "md5": "26b0bf88a706e38d0adea46217c4d160",
               "package_size": "1073741824",
-              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/79.0/update/1/1/Windows/79.0.0_R4C8v7EmosKsRK1Q/packs/production_079-79.0.0-f5c85b0da30-54-HG.zip.013"
+              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.013"
             },
             {
-              "md5": "72da0994580e4c02a737ed3190fe58c7",
+              "md5": "91feed611efde654870998e4a850a704",
               "package_size": "1073741824",
-              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/79.0/update/1/1/Windows/79.0.0_R4C8v7EmosKsRK1Q/packs/production_079-79.0.0-f5c85b0da30-54-HG.zip.014"
+              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.014"
             },
             {
-              "md5": "1d2f984b09f380b5c23eaa72854feddd",
+              "md5": "ae5c2ec473c5f6728d682bebf393b60d",
               "package_size": "1073741824",
-              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/79.0/update/1/1/Windows/79.0.0_R4C8v7EmosKsRK1Q/packs/production_079-79.0.0-f5c85b0da30-54-HG.zip.015"
+              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.015"
             },
             {
-              "md5": "f2c6b56de6df2e58bce502daf054f273",
+              "md5": "45ef0f9a1c8c630b63cf57c907d1a4ea",
               "package_size": "1073741824",
-              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/79.0/update/1/1/Windows/79.0.0_R4C8v7EmosKsRK1Q/packs/production_079-79.0.0-f5c85b0da30-54-HG.zip.016"
+              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.016"
             },
             {
-              "md5": "f0409542f17a04d1a7607271d4c69e78",
+              "md5": "8e58caf61dc03935c6afe477313d8935",
               "package_size": "1073741824",
-              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/79.0/update/1/1/Windows/79.0.0_R4C8v7EmosKsRK1Q/packs/production_079-79.0.0-f5c85b0da30-54-HG.zip.017"
+              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.017"
             },
             {
-              "md5": "f9e7a511e3c3adfd0ddba946bfdab699",
+              "md5": "4e8d36a6510a5f9d713c5b92b3dfda08",
               "package_size": "1073741824",
-              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/79.0/update/1/1/Windows/79.0.0_R4C8v7EmosKsRK1Q/packs/production_079-79.0.0-f5c85b0da30-54-HG.zip.018"
+              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.018"
             },
             {
-              "md5": "72e9b24daab09867fb908fbba95aa0bd",
+              "md5": "3c6dc94a7665748b1983671b0ddca581",
               "package_size": "1073741824",
-              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/79.0/update/1/1/Windows/79.0.0_R4C8v7EmosKsRK1Q/packs/production_079-79.0.0-f5c85b0da30-54-HG.zip.019"
+              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.019"
             },
             {
-              "md5": "72a8b88dba491810aa979e1e5b58f47f",
+              "md5": "2b9e146e65fdcb69d75c96502c70abef",
               "package_size": "1073741824",
-              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/79.0/update/1/1/Windows/79.0.0_R4C8v7EmosKsRK1Q/packs/production_079-79.0.0-f5c85b0da30-54-HG.zip.020"
+              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.020"
             },
             {
-              "md5": "c24168136e6592ba2b49e26293ed46d2",
-              "package_size": "438039777",
-              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/79.0/update/1/1/Windows/79.0.0_R4C8v7EmosKsRK1Q/packs/production_079-79.0.0-f5c85b0da30-54-HG.zip.021"
+              "md5": "294cf60cd44610399b35351d49607fae",
+              "package_size": "1073741824",
+              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.021"
+            },
+            {
+              "md5": "7006a17b8625360d81643bbb3797414a",
+              "package_size": "132984764",
+              "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.022"
             }
           ],
           "sub_channel": "1",
-          "total_size": "48203810158",
+          "total_size": "49614198986",
           "url": ""
         },
         "pre_patch": null,
         "request_version": "",
         "state": 0,
-        "version": "79.0.0"
+        "version": "80.0.0"
       },
       "kind": "get_latest_game"
     }
   ],
   "seq": "",
-  "timestamp": "1793498570499"
+  "timestamp": "1796173262135"
 }
